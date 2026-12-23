@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Convoyeur bi-étage pour la ligne CMS — HAMDI Ahmed</title>
+<meta name="description" content="Étude de cas : conception d’un convoyeur à deux étages avec séquencement par 4 capteurs photoélectriques pour supprimer les arrêts au chargement et au déchargement d’une ligne CMS. Stage Eleonetech, 2024.">
+<meta property="og:title" content="Convoyeur bi-étage pour la ligne CMS — HAMDI Ahmed">
+<meta property="og:description" content="Étude de cas : conception d’un convoyeur à deux étages avec séquencement par 4 capteurs photoélectriques pour supprimer les arrêts au chargement et au déchargement d’une ligne CMS. Stage Eleonetech, 2024.">
+<meta property="og:image" content="../assets/img/cms-charge-5.webp">
+<meta name="theme-color" content="#f2f4f6">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="../assets/fonts/barlow-semi-condensed-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+<a class="skip" href="#contenu">Aller au contenu</a>
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="../index.html" aria-label="HAMDI Ahmed, accueil">
+      <svg class="brand-mark" viewBox="0 0 30 30" aria-hidden="true"><g fill="none" stroke="#14202e" stroke-width="1.4"><path d="M2 9.5 13 7v16L2 20.5z"/><circle cx="22" cy="15" r="6.5"/><circle cx="22" cy="15" r="3"/><path d="M15.5 15h13M22 8.5v13" stroke-width=".7" stroke-dasharray="2 1.2"/></g></svg>
+      HAMDI Ahmed
+    </a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+    <ul class="nav-links" id="menu">
+      <li><a href="../index.html#etudes" aria-current="page">Études de cas</a></li>
+      <li><a href="../index.html#profil">Profil</a></li>
+      <li><a href="../index.html#parcours">Parcours</a></li>
+      <li><a href="../index.html#competences">Compétences</a></li>
+      <li><a href="../index.html#certifications">Certifications</a></li>
+      <li><a href="../index.html#contact">Contact</a></li>
+    </ul>
+  </div>
+</header>
+<main id="contenu">
+<div class="wrap">
+  <p class="crumbs"><a href="../index.html#etudes">Études de cas</a> / Convoyeur bi-étage</p>
+  <header class="cs-head">
+    <p class="cs-kind">Stage ouvrier, Eleonetech, 2024</p>
+    <h1 class="cs-title">Convoyeur bi-étage pour la ligne CMS</h1>
+    <p class="cs-lede">Les machines de chargement et de déchargement de la ligne de cartes électroniques n’acceptaient qu’un rack à la fois. À chaque rack vide ou plein, un opérateur devait intervenir et le flux s’interrompait.</p>
+    <dl class="facts">
+      <div><dt>Entreprise</dt><dd>Eleonetech, groupe OneTech, Bizerte</dd></div>
+      <div><dt>Ligne</dt><dd>CMS, assemblage de cartes PCB</dd></div>
+      <div><dt>Durée</dt><dd>2 mois, juillet et août 2024</dd></div>
+      <div><dt>Outils</dt><dd>SOLIDWORKS, catalogues de composants standards</dd></div>
+    </dl>
+  </header>
+  <figure class="fig"><div class="fig-img"><button class="zoom" type="button" aria-label="Agrandir : Le convoyeur conçu. Deux étages identiques en profilés aluminium, chaîne articulée entraînée par moteur réversible, capteurs photoélectriques."><img src="../assets/img/cms-composants.webp" width="633" height="478" alt="Le convoyeur conçu. Deux étages identiques en profilés aluminium, chaîne articulée entraînée par moteur réversible, capteurs photoélectriques." loading="lazy" decoding="async"></button></div><figcaption><b>Le convoyeur conçu.</b> Deux étages identiques en profilés aluminium, chaîne articulée entraînée par moteur réversible, capteurs photoélectriques.</figcaption></figure>
+</div>
+
+<section class="cs-section">
+  <div class="wrap cs-grid">
+    <h2>Le problème sur la ligne</h2>
+    <div class="prose">
+      <p>Les cartes arrivent empilées dans des racks. Le chargeur les présente une à une à la ligne, puis le déchargeur range les cartes terminées dans d’autres racks. L’observation du processus a mis en évidence quatre conséquences d’une capacité limitée à un rack :</p>
+      <ul>
+        <li>des interventions manuelles répétées pour insérer et retirer les racks ;</li>
+        <li>un temps de production allongé par chaque arrêt ;</li>
+        <li>une ligne moins capable d’absorber un changement de commande ou de volume ;</li>
+        <li>des racks stockés autour des machines, qui encombrent les allées.</li>
+      </ul>
+      <div class="figs">
+        <figure class="fig"><div class="fig-img"><button class="zoom" type="button" aria-label="Agrandir : Le chargeur de la ligne, tel qu’observé sur le terrain."><img src="../assets/img/cms-photo-ligne.webp" width="433" height="740" alt="Le chargeur de la ligne, tel qu’observé sur le terrain." loading="lazy" decoding="async"></button></div><figcaption>Le chargeur de la ligne, tel qu’observé sur le terrain.</figcaption></figure>
+        <figure class="fig"><div class="fig-img"><button class="zoom" type="button" aria-label="Agrandir : Racks de cartes en attente autour des machines."><img src="../assets/img/cms-photo-racks.webp" width="752" height="706" alt="Racks de cartes en attente autour des machines." loading="lazy" decoding="async"></button></div><figcaption>Racks de cartes en attente autour des machines.</figcaption></figure>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="cs-section">
+  <div class="wrap cs-grid">
+    <h2>Avant et après</h2>
+    <div class="prose">
+      <div class="figs">
+        <figure class="fig"><div class="fig-img"><button class="zoom" type="button" aria-label="Agrandir : Avant. Machine de déchargement existante : un seul rack sur le convoyeur de chargement."><img src="../assets/img/cms-existant.webp" width="483" height="400" alt="Avant. Machine de déchargement existante : un seul rack sur le convoyeur de chargement." loading="lazy" decoding="async"></button></div><figcaption><b>Avant.</b> Machine de déchargement existante : un seul rack sur le convoyeur de chargement.</figcaption></figure>
+        <figure class="fig"><div class="fig-img"><button class="zoom" type="button" aria-label="Agrandir : Après. Le convoyeur bi-étage accolé à la machine : trois racks gérés sans intervention."><img src="../assets/img/cms-decharge-8.webp" width="482" height="417" alt="Après. Le convoyeur bi-étage accolé à la machine : trois racks gérés sans intervention." loading="lazy" decoding="async"></button></div><figcaption><b>Après.</b> Le convoyeur bi-étage accolé à la machine : trois racks gérés sans intervention.</figcaption></figure>
+      </div>
+      <h3>Principe retenu</h3>
+      <p>Côté chargement, l’étage inférieur reçoit les racks pleins de cartes à traiter et l’étage supérieur stocke les racks vidés. Côté déchargement, c’est l’inverse : racks vides en bas, racks remplis en haut. Les flux de racks pleins et vides ne se croisent plus.</p>
+      <h3>Contraintes de dimensionnement</h3>
+      <ul>
+        <li>Racks du modèle E8802 utilisés par l’entreprise : 460 × 400 × 563 mm. Le second étage doit laisser passer un rack sur le premier.</li>
+        <li>Hauteurs et interfaces imposées par les machines de chargement et de déchargement existantes.</li>
+        <li>Encombrement au sol limité, sans gêner la circulation ni l’ergonomie des opérateurs.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="cs-section">
+  <div class="wrap cs-grid">
+    <h2>Simulation du cycle de chargement<small>Chaque étape reprend le cycle décrit dans le rapport. Le schéma de principe suit la position des racks et l’état des capteurs.</small></h2>
+    <div>
+      <div class="lab">
+        <div class="lab-head"><h3>Schéma de principe</h3><p>Sans échelle. Étage 1 : racks pleins, étage 2 : racks vidés. Capteurs actifs en bleu.</p></div>
+        <div class="lab-body"><div id="conveyor-schema"></div><noscript><p class="muted">Le schéma animé nécessite JavaScript ; les étapes ci-dessous restent lisibles.</p></noscript></div>
+        <div class="player" id="player-charge" data-delay="4200" style="border-top:1px solid var(--rule)">
+          <div class="player-side">
+            <ol class="player-list">
+              <li data-img="../assets/img/cms-charge-1.webp" data-alt="Arrivée des racks"><button type="button"><span><b>Arrivée des racks</b>Un rack plein est amené vers l’élévateur ; deux autres attendent sur le premier étage, jusqu’au capteur S1.<img src="../assets/img/cms-charge-1.webp" width="563" height="433" alt="Arrivée des racks" loading="lazy" decoding="async" class="step-img"></span></button></li>
+              <li data-img="../assets/img/cms-charge-2.webp" data-alt="Serrage"><button type="button"><span><b>Serrage</b>Le rack 1 en position, les vérins de serrage rotatifs l’immobilisent.<img src="../assets/img/cms-charge-2.webp" width="579" height="395" alt="Serrage" loading="lazy" decoding="async" class="step-img"></span></button></li>
+              <li data-img="../assets/img/cms-charge-3.webp" data-alt="Transfert des cartes"><button type="button"><span><b>Transfert des cartes</b>L’élévateur monte jusqu’à aligner une carte avec la ligne ; un vérin la pousse sur le convoyeur de ligne, puis l’élévateur aligne la suivante.<img src="../assets/img/cms-charge-3.webp" width="439" height="401" alt="Transfert des cartes" loading="lazy" decoding="async" class="step-img"></span></button></li>
+              <li data-img="../assets/img/cms-charge-4.webp" data-alt="Rack 1 vidé"><button type="button"><span><b>Rack 1 vidé</b>Le rack passe au second étage ; S2 le détecte et lance le moteur jusqu’au capteur S3.<img src="../assets/img/cms-charge-4.webp" width="553" height="395" alt="Rack 1 vidé" loading="lazy" decoding="async" class="step-img"></span></button></li>
+              <li data-img="../assets/img/cms-charge-5.webp" data-alt="Rack 2"><button type="button"><span><b>Rack 2</b>L’élévateur redescend, le rack 2 prend place et le rack 3 avance jusqu’à S1. Serrage, puis transfert des cartes.<img src="../assets/img/cms-charge-5.webp" width="423" height="400" alt="Rack 2" loading="lazy" decoding="async" class="step-img"></span></button></li>
+              <li data-img="../assets/img/cms-charge-6.webp" data-alt="Rack 2 vidé"><button type="button"><span><b>Rack 2 vidé</b>Il monte au second étage ; le moteur s’arrête quand le rack 1 atteint S4 et le rack 2 atteint S3.<img src="../assets/img/cms-charge-6.webp" width="538" height="395" alt="Rack 2 vidé" loading="lazy" decoding="async" class="step-img"></span></button></li>
+              <li data-img="../assets/img/cms-charge-7.webp" data-alt="Rack 3"><button type="button"><span><b>Rack 3</b>L’élévateur redescend, le rack 3 se positionne, il est serré et ses cartes sont transférées.<img src="../assets/img/cms-charge-7.webp" width="470" height="393" alt="Rack 3" loading="lazy" decoding="async" class="step-img"></span></button></li>
+              <li data-img="../assets/img/cms-charge-8.webp" data-alt="Évacuation"><button type="button"><span><b>Évacuation</b>S4 signale le rack 1 : l’opérateur l’évacue, le convoyeur avance le rack 2 en S4 et le rack 3 en S3, l’élévateur redescend.<img src="../assets/img/cms-charge-8.webp" width="470" height="399" alt="Évacuation" loading="lazy" decoding="async" class="step-img"></span></button></li>
+            </ol>
+          </div>
+        </div>
+      </div>
+
+      <div class="lab">
+        <div class="lab-head"><h3>Cycle de déchargement</h3><p>Même logique, racks vides en bas, racks remplis en haut</p></div>
+        <div class="player" data-delay="4200">
+          <div class="player-side">
+            <ol class="player-list">
+              <li data-img="../assets/img/cms-decharge-1.webp" data-alt="Arrivée des racks vides"><button type="button"><span><b>Arrivée des racks vides</b>Un rack vide est amené vers l’élévateur ; deux autres attendent jusqu’au capteur S1.<img src="../assets/img/cms-decharge-1.webp" width="605" height="433" alt="Arrivée des racks vides" loading="lazy" decoding="async" class="step-img"></span></button></li>
+              <li data-img="../assets/img/cms-decharge-2.webp" data-alt="Serrage"><button type="button"><span><b>Serrage</b>Les vérins de serrage rotatifs fixent le rack 1.<img src="../assets/img/cms-decharge-2.webp" width="494" height="402" alt="Serrage" loading="lazy" decoding="async" class="step-img"></span></button></li>
+              <li data-img="../assets/img/cms-decharge-3.webp" data-alt="Remplissage"><button type="button"><span><b>Remplissage</b>L’élévateur aligne le rack avec la ligne ; chaque carte terminée y est rangée, puis il monte d’un cran.<img src="../assets/img/cms-decharge-3.webp" width="583" height="402" alt="Remplissage" loading="lazy" decoding="async" class="step-img"></span></button></li>
+              <li data-img="../assets/img/cms-decharge-4.webp" data-alt="Rack 1 rempli"><button type="button"><span><b>Rack 1 rempli</b>Il passe au second étage ; S2 lance le moteur jusqu’à S3.<img src="../assets/img/cms-decharge-4.webp" width="513" height="402" alt="Rack 1 rempli" loading="lazy" decoding="async" class="step-img"></span></button></li>
+              <li data-img="../assets/img/cms-decharge-5.webp" data-alt="Rack 2"><button type="button"><span><b>Rack 2</b>L’élévateur redescend, le rack 2 prend place, le rack 3 atteint S1. Serrage et remplissage.<img src="../assets/img/cms-decharge-5.webp" width="452" height="392" alt="Rack 2" loading="lazy" decoding="async" class="step-img"></span></button></li>
+              <li data-img="../assets/img/cms-decharge-6.webp" data-alt="Rack 2 rempli"><button type="button"><span><b>Rack 2 rempli</b>Il monte ; le convoyeur s’arrête avec le rack 1 en S4 et le rack 2 en S3.<img src="../assets/img/cms-decharge-6.webp" width="583" height="392" alt="Rack 2 rempli" loading="lazy" decoding="async" class="step-img"></span></button></li>
+              <li data-img="../assets/img/cms-decharge-7.webp" data-alt="Rack 3"><button type="button"><span><b>Rack 3</b>Positionnement, serrage, remplissage du dernier rack.<img src="../assets/img/cms-decharge-7.webp" width="551" height="399" alt="Rack 3" loading="lazy" decoding="async" class="step-img"></span></button></li>
+              <li data-img="../assets/img/cms-decharge-8.webp" data-alt="Évacuation"><button type="button"><span><b>Évacuation</b>S4 signale le rack 1 rempli : l’opérateur l’évacue et les racks avancent d’une position.<img src="../assets/img/cms-decharge-8.webp" width="482" height="417" alt="Évacuation" loading="lazy" decoding="async" class="step-img"></span></button></li>
+            </ol>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="cs-section">
+  <div class="wrap cs-grid">
+    <h2>Conception et composants<small>Le convoyeur réutilise des composants déjà en stock au magasin de maintenance.</small></h2>
+    <div class="prose">
+      <p>Les deux étages sont identiques, ce qui simplifie la fabrication et la maintenance. La plupart des composants sont standards et proviennent des mêmes gammes que les convoyeurs déjà installés sur les machines.</p>
+      <div class="table-scroll">
+      <table class="data">
+        <thead><tr><th scope="col">Composant</th><th scope="col" class="num">Qté</th><th scope="col">Référence ou matière</th><th scope="col">Rôle</th></tr></thead>
+        <tbody>
+          <tr><td>Profilé aluminium 30 × 90</td><td class="num">4</td><td>HFS6-3090-990</td><td>Ossature principale</td></tr>
+          <tr><td>Profilés aluminium 30 × 60</td><td class="num">8</td><td>HFS6-3060-522 et -934</td><td>Montants et traverses</td></tr>
+          <tr><td>Moteur réversible</td><td class="num">2</td><td>S8R25GXCE</td><td>Entraînement bidirectionnel d’un étage</td></tr>
+          <tr><td>Poulies synchrones et courroies crantées</td><td class="num">2 + 2 + 2</td><td>HTPA24S5M150, HTBN415S5M150</td><td>Transmission sans glissement</td></tr>
+          <tr><td>Pignons standard</td><td class="num">8</td><td>SP40B16-N-14</td><td>Entraînement de la chaîne</td></tr>
+          <tr><td>Chaîne articulée</td><td class="num">624 maillons</td><td>CHEED 40, polyacétal</td><td>Transport des racks</td></tr>
+          <tr><td>Guides de chaîne</td><td class="num">4</td><td>GDT40-848, inox</td><td>Alignement de la chaîne</td></tr>
+          <tr><td>Capteurs photoélectriques</td><td class="num">4</td><td>E3Z-LT61</td><td>Détection des racks S1 à S4</td></tr>
+          <tr><td>Supports de nivellement</td><td class="num">4</td><td>NFJN12-75</td><td>Mise à niveau au sol</td></tr>
+        </tbody>
+      </table>
+      </div>
+      <p class="note">Extrait de la nomenclature de 38 repères du plan d’ensemble.</p>
+      <h3>Dossier de plans</h3>
+      <ul class="drawings">
+        <li><button class="zoom" type="button" data-full="../assets/img/cms-plan-ensemble.webp" aria-label="Agrandir le plan d'ensemble du convoyeur"><img src="../assets/img/cms-plan-ensemble-mini.webp" width="640" height="453" alt="Plan d&#x27;ensemble du convoyeur à deux étages" decoding="async"></button><div><b>Plan d’ensemble du convoyeur</b><span>A3, échelle 1:13, nomenclature de 38 repères</span></div></li>
+      </ul>
+      <h3>Compétences mobilisées</h3>
+      <ul class="chips"><li>Cartographie de processus</li><li>Conception de machine</li><li>Séquencement par capteurs</li><li>Choix de composants standards</li><li>Intégration à l’existant</li><li>Mise en plan et nomenclature</li></ul>
+    </div>
+  </div>
+</section>
+
+<div class="wrap">
+  <nav class="pager" aria-label="Autres études de cas">
+    <a href="dispositif-soudure.html"><span>Étude précédente</span><b>Dispositif de soudure HF</b></a>
+    <a href="impression-3d-bras-robot.html"><span>Étude suivante</span><b>Impression FDM et bras robot</b></a>
+  </nav>
+</div>
+
+</main>
+<footer class="footer">
+  <div class="wrap">
+    <span>© <span data-year>2026</span> HAMDI Ahmed. Images, plans et résultats de simulation issus de mes rapports de stage et de projet.</span>
+    <a href="../index.html#contact">Me contacter</a>
+  </div>
+</footer>
+<script src="../assets/js/main.js" defer></script>
+<script src="../assets/js/conveyor.js" defer></script>
+</body>
+</html>

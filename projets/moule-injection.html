@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Moule d’injection 4 empreintes en PA66 — HAMDI Ahmed</title>
+<meta name="description" content="Étude de cas : conception d’un moule d’injection deux plaques à 4 empreintes pour la pièce Push Button Mode (Valeo), avec étude rhéologique sous SOLIDWORKS Plastics. Stage Techniplast, 2025.">
+<meta property="og:title" content="Moule d’injection 4 empreintes en PA66 — HAMDI Ahmed">
+<meta property="og:description" content="Étude de cas : conception d’un moule d’injection deux plaques à 4 empreintes pour la pièce Push Button Mode (Valeo), avec étude rhéologique sous SOLIDWORKS Plastics. Stage Techniplast, 2025.">
+<meta property="og:image" content="../assets/img/moule-sim-remplissage.webp">
+<meta name="theme-color" content="#f2f4f6">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="../assets/fonts/barlow-semi-condensed-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+<a class="skip" href="#contenu">Aller au contenu</a>
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="../index.html" aria-label="HAMDI Ahmed, accueil">
+      <svg class="brand-mark" viewBox="0 0 30 30" aria-hidden="true"><g fill="none" stroke="#14202e" stroke-width="1.4"><path d="M2 9.5 13 7v16L2 20.5z"/><circle cx="22" cy="15" r="6.5"/><circle cx="22" cy="15" r="3"/><path d="M15.5 15h13M22 8.5v13" stroke-width=".7" stroke-dasharray="2 1.2"/></g></svg>
+      HAMDI Ahmed
+    </a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+    <ul class="nav-links" id="menu">
+      <li><a href="../index.html#etudes" aria-current="page">Études de cas</a></li>
+      <li><a href="../index.html#profil">Profil</a></li>
+      <li><a href="../index.html#parcours">Parcours</a></li>
+      <li><a href="../index.html#competences">Compétences</a></li>
+      <li><a href="../index.html#certifications">Certifications</a></li>
+      <li><a href="../index.html#contact">Contact</a></li>
+    </ul>
+  </div>
+</header>
+<main id="contenu">
+<div class="wrap">
+  <p class="crumbs"><a href="../index.html#etudes">Études de cas</a> / Moule d’injection</p>
+  <header class="cs-head">
+    <p class="cs-kind">Stage technicien, Techniplast, 2025</p>
+    <h1 class="cs-title">Moule d’injection 4 empreintes pour une pièce automobile en PA66</h1>
+    <p class="cs-lede">Une pièce de 0,41 g, une commande de 100 000 exemplaires et une question avant toute conception : où injecter pour remplir les quatre empreintes sans défaut ?</p>
+    <dl class="facts">
+      <div><dt>Entreprise</dt><dd>Techniplast, groupe OneTech, Bizerte</dd></div>
+      <div><dt>Client final</dt><dd>Valeo</dd></div>
+      <div><dt>Durée</dt><dd>3 mois, juin à août 2025</dd></div>
+      <div><dt>Outils</dt><dd>SOLIDWORKS, SOLIDWORKS Plastics</dd></div>
+    </dl>
+  </header>
+  <figure class="fig wide"><div class="fig-img"><button class="zoom" type="button" aria-label="Agrandir : Vue éclatée du moule conçu. Plaques de fixation, porte-empreintes côté injection et côté éjection, batterie d’éjection et éléments de guidage."><img src="../assets/img/moule-eclate-cao.webp" width="1363" height="629" alt="Vue éclatée du moule conçu. Plaques de fixation, porte-empreintes côté injection et côté éjection, batterie d’éjection et éléments de guidage." loading="lazy" decoding="async"></button></div><figcaption><b>Vue éclatée du moule conçu.</b> Plaques de fixation, porte-empreintes côté injection et côté éjection, batterie d’éjection et éléments de guidage.</figcaption></figure>
+</div>
+
+<section class="cs-section">
+  <div class="wrap cs-grid">
+    <h2>La pièce et son cahier des charges</h2>
+    <div class="prose">
+      <p>La pièce « Push Button Mode » appartient au système de commande du volume sonore placé derrière le volant d’un véhicule. Elle est injectée en polyamide PA66. Elle porte des clips, une nervure en croix et deux pions de positionnement, avec des tolérances serrées sur les pions (Ø 2,47 ± 0,05 mm) et sur l’entraxe des clips (14,73 ± 0,18 mm).</p>
+      <div class="figs three">
+        <figure class="fig"><div class="fig-img"><button class="zoom" type="button" aria-label="Agrandir : Face d’aspect de la pièce."><img src="../assets/img/moule-piece-a.webp" width="480" height="256" alt="Face d’aspect de la pièce." loading="lazy" decoding="async"></button></div><figcaption>Face d’aspect de la pièce.</figcaption></figure>
+        <figure class="fig"><div class="fig-img"><button class="zoom" type="button" aria-label="Agrandir : Face intérieure : clips et nervure en croix."><img src="../assets/img/moule-piece-b.webp" width="502" height="246" alt="Face intérieure : clips et nervure en croix." loading="lazy" decoding="async"></button></div><figcaption>Face intérieure : clips et nervure en croix.</figcaption></figure>
+        <figure class="fig"><div class="fig-img"><button class="zoom" type="button" aria-label="Agrandir : Les deux pions de positionnement."><img src="../assets/img/moule-piece-dessous.webp" width="441" height="217" alt="Les deux pions de positionnement." loading="lazy" decoding="async"></button></div><figcaption>Les deux pions de positionnement.</figcaption></figure>
+      </div>
+      <h3>Données matière et procédé retenues</h3>
+      <div class="table-scroll">
+      <table class="data">
+        <thead><tr><th scope="col">Paramètre</th><th scope="col" class="num">Valeur</th><th scope="col">Paramètre</th><th scope="col" class="num">Valeur</th></tr></thead>
+        <tbody>
+          <tr><td>Température de fusion</td><td class="num">262 °C</td><td>Module d’élasticité</td><td class="num">3 100 MPa</td></tr>
+          <tr><td>Température d’injection</td><td class="num">290 °C</td><td>Module de cisaillement</td><td class="num">1 130 MPa</td></tr>
+          <tr><td>Température du moule</td><td class="num">70 °C</td><td>Pression de maintien</td><td class="num">50 à 100 bar</td></tr>
+          <tr><td>Température d’éjection</td><td class="num">190 °C</td><td>Temps de maintien</td><td class="num">4 s</td></tr>
+        </tbody>
+      </table>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="cs-section">
+  <div class="wrap cs-grid">
+    <h2>Analyse de moulabilité<small>La pièce impose le moule : on vérifie qu’elle peut être démoulée avant de dessiner la moindre plaque.</small></h2>
+    <div class="prose">
+      <ol class="steps">
+        <li><div><h3>Plan de joint</h3><p>La géométrie compacte et symétrique permet une ligne de joint continue sur le contour de la pièce.</p></div></li>
+        <li><div><h3>Analyse des dépouilles</h3><p>Cartographie des faces en dépouille positive, requise ou négative, pour repérer les contre-dépouilles.</p></div></li>
+        <li><div><h3>Surface de joint</h3><p>Construction de la surface qui séparera l’empreinte côté injection de l’empreinte côté éjection.</p></div></li>
+      </ol>
+      <div class="figs three">
+        <figure class="fig"><div class="fig-img"><button class="zoom" type="button" aria-label="Agrandir : Ligne de joint tracée sur le contour."><img src="../assets/img/moule-plan-joint.webp" width="408" height="429" alt="Ligne de joint tracée sur le contour." loading="lazy" decoding="async"></button></div><figcaption>Ligne de joint tracée sur le contour.</figcaption></figure>
+        <figure class="fig"><div class="fig-img"><button class="zoom" type="button" aria-label="Agrandir : Analyse des dépouilles : vert positive, jaune requise, rouge négative."><img src="../assets/img/moule-depouille.webp" width="681" height="327" alt="Analyse des dépouilles : vert positive, jaune requise, rouge négative." loading="lazy" decoding="async"></button></div><figcaption>Analyse des dépouilles : vert positive, jaune requise, rouge négative.</figcaption></figure>
+        <figure class="fig"><div class="fig-img"><button class="zoom" type="button" aria-label="Agrandir : Surface de joint générée."><img src="../assets/img/moule-surface-joint.webp" width="508" height="304" alt="Surface de joint générée." loading="lazy" decoding="async"></button></div><figcaption>Surface de joint générée.</figcaption></figure>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="cs-section">
+  <div class="wrap cs-grid">
+    <h2>Simulation du remplissage<small>SOLIDWORKS Plastics, PA66. Les valeurs minimales et maximales sont celles affichées par le logiciel.</small></h2>
+    <div>
+      <div class="lab" data-tabs>
+        <div class="lab-head"><h3>Résultats de l’étude rhéologique</h3><p>Choisir un résultat</p></div>
+        <div class="tabs" role="tablist" aria-label="Résultats de simulation">
+          <button role="tab" id="tab-a" aria-controls="p-a" aria-selected="true">Point d’injection</button>
+          <button role="tab" id="tab-b" aria-controls="p-b" aria-selected="false" tabindex="-1">Temps de remplissage</button>
+          <button role="tab" id="tab-c" aria-controls="p-c" aria-selected="false" tabindex="-1">Pièges à air</button>
+          <button role="tab" id="tab-d" aria-controls="p-d" aria-selected="false" tabindex="-1">Lignes de soudure</button>
+          <button role="tab" id="tab-e" aria-controls="p-e" aria-selected="false" tabindex="-1">Température</button>
+        </div>
+        <div class="tabpanel" role="tabpanel" id="p-a" aria-labelledby="tab-a">
+          <div class="tp-img"><img src="../assets/img/moule-sim-injection.webp" width="521" height="486" alt="Position du point d&#x27;injection, repérée par un cône rouge sur le flanc de la pièce" decoding="async"></div>
+          <div><h4>Où injecter</h4><p>Le seuil est placé sur une zone assez épaisse pour bien alimenter la pièce, loin des surfaces fonctionnelles et visibles, et de façon à écarter les lignes de soudure des zones sollicitées.</p></div>
+        </div>
+        <div class="tabpanel" role="tabpanel" id="p-b" aria-labelledby="tab-b" hidden>
+          <div class="tp-img"><img src="../assets/img/moule-sim-remplissage.webp" width="882" height="569" alt="Cartographie du temps de remplissage, du bleu au point d&#x27;injection au rouge en extrémité des pions" decoding="async"></div>
+          <div><h4>Temps de remplissage</h4><div class="range-read"><div><b>0,0025 s</b><span>minimum</span></div><div><b>1,0863 s</b><span>maximum</span></div></div><p>Le front de matière progresse régulièrement depuis le seuil et les extrémités des pions se remplissent en dernier. La répartition confirme le choix du point d’injection et l’équilibre de l’écoulement.</p></div>
+        </div>
+        <div class="tabpanel" role="tabpanel" id="p-c" aria-labelledby="tab-c" hidden>
+          <div class="tp-img"><img src="../assets/img/moule-sim-air.webp" width="999" height="600" alt="Localisation des pièges à air, points violets en fin d&#x27;écoulement" decoding="async"></div>
+          <div><h4>Pièges à air</h4><p>Les points marqués se trouvent en fin d’écoulement et dans les zones confinées. Ils indiquent où l’air doit pouvoir s’échapper ; le moule reçoit pour cela des rainures d’évent dans le plan de joint.</p></div>
+        </div>
+        <div class="tabpanel" role="tabpanel" id="p-d" aria-labelledby="tab-d" hidden>
+          <div class="tp-img"><img src="../assets/img/moule-sim-soudure.webp" width="825" height="586" alt="Lignes de soudure colorées par angle de rencontre des fronts" decoding="async"></div>
+          <div><h4>Lignes de soudure</h4><div class="range-read"><div><b>0,22°</b><span>minimum</span></div><div><b>145,39°</b><span>maximum</span></div></div><p>Les lignes de soudure existent mais restent hors des zones critiques de la pièce. Elles ont été jugées acceptables.</p></div>
+        </div>
+        <div class="tabpanel" role="tabpanel" id="p-e" aria-labelledby="tab-e" hidden>
+          <div class="tp-img"><img src="../assets/img/moule-sim-temperature.webp" width="1000" height="584" alt="Température en fin de remplissage, de 88,63 à 280 degrés" decoding="async"></div>
+          <div><h4>Température en fin de remplissage</h4><div class="range-read"><div><b>88,63 °C</b><span>minimum</span></div><div><b>280,00 °C</b><span>maximum</span></div></div><p>Le gradient entre zones chaudes et froides désigne les secteurs où le refroidissement du moule doit être le plus efficace.</p></div>
+        </div>
+      </div>
+      <div class="figs">
+        <figure class="fig"><div class="video"><video controls preload="none" playsinline poster="../assets/media/remplissage-poster.jpg" aria-label="Animation du remplissage, de la carotte à la pièce"><source src="../assets/media/remplissage.mp4" type="video/mp4"></video></div><figcaption><b>Animation du remplissage</b>, de la carotte jusqu’aux empreintes.</figcaption></figure>
+        <figure class="fig"><div class="video"><video controls preload="none" playsinline poster="../assets/media/moule-rotation-poster.jpg" aria-label="Rotation de la maquette 3D du moule"><source src="../assets/media/moule-rotation.mp4" type="video/mp4"></video></div><figcaption><b>Rotation de la maquette 3D</b> du moule assemblé.</figcaption></figure>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="cs-section">
+  <div class="wrap cs-grid">
+    <h2>Conception du moule<small>Chaque choix est justifié par la pièce, la commande et les presses de l’atelier.</small></h2>
+    <div class="prose">
+      <div class="results">
+        <div><b>2 plaques</b><span>pas de contre-dépouille, un seul point d’injection</span></div>
+        <div><b>4</b><span>empreintes pour 100 000 pièces</span></div>
+        <div><b>1,4 %</b><span>retrait appliqué dans toutes les directions</span></div>
+        <div><b>0,02 mm</b><span>profondeur des rainures d’évent</span></div>
+      </div>
+      <h3>Type de moule</h3>
+      <p>Le moule deux plaques suffit : la pièce n’a pas de contre-dépouille et se remplit par un seul point. Un moule trois plaques n’apporterait rien, et les canaux chauds ne se justifient pas économiquement pour une pièce de 0,41 g.</p>
+      <h3>Mise en forme</h3>
+      <p>Les porte-empreintes, côté injection et côté éjection, sont en acier X38CrMo5-1. Le retrait du PA66 est pris en compte par un coefficient moyen de 1,4 %, que la géométrie compacte de la pièce permet d’appliquer uniformément.</p>
+      <div class="figs">
+        <figure class="fig"><div class="fig-img"><button class="zoom" type="button" aria-label="Agrandir : Porte-empreintes côté éjection."><img src="../assets/img/moule-empreinte-ejection.webp" width="612" height="426" alt="Porte-empreintes côté éjection." loading="lazy" decoding="async"></button></div><figcaption>Porte-empreintes côté éjection.</figcaption></figure>
+        <figure class="fig"><div class="fig-img"><button class="zoom" type="button" aria-label="Agrandir : Porte-empreintes côté injection."><img src="../assets/img/moule-empreinte-injection.webp" width="627" height="423" alt="Porte-empreintes côté injection." loading="lazy" decoding="async"></button></div><figcaption>Porte-empreintes côté injection.</figcaption></figure>
+      </div>
+      <h3>Alimentation</h3>
+      <p>La carotte est dimensionnée à partir de l’épaisseur maximale de la pièce côté injection, e<sub>max</sub> = 2,5 mm : D<sub>c</sub> = e<sub>max</sub> + 1,5 = 4 mm. Les canaux, cylindriques avec dépouille, distribuent la matière vers les quatre empreintes. Le seuil est de type sous-marin : il se sépare seul de la pièce à l’éjection et laisse une trace discrète.</p>
+      <div class="figs">
+        <figure class="fig"><div class="fig-img"><button class="zoom" type="button" aria-label="Agrandir : Relations de dimensionnement de la carotte : Dc = emax + 1,5 mm."><img src="../assets/img/moule-carotte.webp" width="346" height="374" alt="Relations de dimensionnement de la carotte : Dc = emax + 1,5 mm." loading="lazy" decoding="async"></button></div><figcaption>Relations de dimensionnement de la carotte : D<sub>c</sub> = e<sub>max</sub> + 1,5 mm.</figcaption></figure>
+        <figure class="fig"><div class="fig-img"><button class="zoom" type="button" aria-label="Agrandir : Paramètres géométriques d’un seuil sous-marin."><img src="../assets/img/moule-seuil.webp" width="600" height="385" alt="Paramètres géométriques d’un seuil sous-marin." loading="lazy" decoding="async"></button></div><figcaption>Paramètres géométriques d’un seuil sous-marin.</figcaption></figure>
+        <figure class="fig"><div class="fig-img"><button class="zoom" type="button" aria-label="Agrandir : Système d’alimentation : canal principal, canaux secondaires, seuils et 4 pièces."><img src="../assets/img/moule-alimentation.webp" width="531" height="465" alt="Système d’alimentation : canal principal, canaux secondaires, seuils et 4 pièces." loading="lazy" decoding="async"></button></div><figcaption>Système d’alimentation : canal principal, canaux secondaires, seuils et 4 pièces.</figcaption></figure>
+        <figure class="fig"><div class="fig-img"><button class="zoom" type="button" aria-label="Agrandir : Rainures d’évent usinées dans le plan de joint."><img src="../assets/img/moule-events.webp" width="410" height="310" alt="Rainures d’évent usinées dans le plan de joint." loading="lazy" decoding="async"></button></div><figcaption>Rainures d’évent usinées dans le plan de joint.</figcaption></figure>
+      </div>
+      <h3>Refroidissement et éjection</h3>
+      <p>Chaque porte-empreintes reçoit son propre circuit de refroidissement, dimensionné d’après les standards de l’entreprise pour des pièces comparables et compatible avec les presses disponibles. L’éjection se fait par éjecteurs lames et épaulés.</p>
+      <div class="figs">
+        <figure class="fig"><div class="fig-img"><button class="zoom" type="button" aria-label="Agrandir : Circuit de refroidissement côté éjection."><img src="../assets/img/moule-refroidissement-ejection.webp" width="699" height="446" alt="Circuit de refroidissement côté éjection." loading="lazy" decoding="async"></button></div><figcaption>Circuit de refroidissement côté éjection.</figcaption></figure>
+        <figure class="fig"><div class="fig-img"><button class="zoom" type="button" aria-label="Agrandir : Circuit de refroidissement côté injection."><img src="../assets/img/moule-refroidissement-injection.webp" width="699" height="456" alt="Circuit de refroidissement côté injection." loading="lazy" decoding="async"></button></div><figcaption>Circuit de refroidissement côté injection.</figcaption></figure>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="cs-section">
+  <div class="wrap cs-grid">
+    <h2>Livrables</h2>
+    <div class="prose">
+      <p>Le stage s’est conclu par un dossier technique complet : plan d’ensemble éclaté avec nomenclature, plans de définition des plaques et choix des composants standards sur catalogue.</p>
+      <ul class="drawings">
+        <li><button class="zoom" type="button" data-full="../assets/img/moule-plan-eclate.webp" aria-label="Agrandir le plan d'ensemble éclaté du moule"><img src="../assets/img/moule-plan-eclate-mini.webp" width="640" height="453" alt="Plan d&#x27;ensemble éclaté du moule" decoding="async"></button><div><b>Plan d’ensemble éclaté</b><span>Format A3, avec nomenclature</span></div></li>
+        <li><button class="zoom" type="button" data-full="../assets/img/moule-plan-porte-empreinte.webp" aria-label="Agrandir le plan du porte-empreintes côté éjection"><img src="../assets/img/moule-plan-porte-empreinte-mini.webp" width="453" height="640" alt="Plan du porte-empreintes côté éjection" decoding="async"></button><div><b>Porte-empreintes côté éjection</b><span>Plan de définition</span></div></li>
+      </ul>
+      <h3>Compétences mobilisées</h3>
+      <ul class="chips"><li>Analyse de moulabilité</li><li>SOLIDWORKS Plastics</li><li>Conception de moule</li><li>Dimensionnement d’alimentation</li><li>Mise en plan</li><li>Choix de composants standards</li></ul>
+    </div>
+  </div>
+</section>
+
+<div class="wrap">
+  <nav class="pager" aria-label="Autres études de cas">
+    <a href="../index.html#etudes"><span>Retour</span><b>Toutes les études de cas</b></a>
+    <a href="dispositif-soudure.html"><span>Étude suivante</span><b>Dispositif de soudure HF</b></a>
+  </nav>
+</div>
+
+</main>
+<footer class="footer">
+  <div class="wrap">
+    <span>© <span data-year>2026</span> HAMDI Ahmed. Images, plans et résultats de simulation issus de mes rapports de stage et de projet.</span>
+    <a href="../index.html#contact">Me contacter</a>
+  </div>
+</footer>
+<script src="../assets/js/main.js" defer></script>
+
+</body>
+</html>

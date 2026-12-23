@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Outil de diagnostic de l’engagement sur ligne de production — HAMDI Ahmed</title>
+<meta name="description" content="Étude de cas : diagnostic du potentiel d’engagement d’opérateurs avec le modèle Octalysis, construction d’un questionnaire de 24 items pondérés par AHP et d’une application web validée sur une ligne automobile. Projet PJT, Arts et Métiers Aix-en-Provence, 2025–2026.">
+<meta property="og:title" content="Outil de diagnostic de l’engagement sur ligne de production — HAMDI Ahmed">
+<meta property="og:description" content="Étude de cas : diagnostic du potentiel d’engagement d’opérateurs avec le modèle Octalysis, construction d’un questionnaire de 24 items pondérés par AHP et d’une application web validée sur une ligne automobile. Projet PJT, Arts et Métiers Aix-en-Provence, 2025–2026.">
+<meta property="og:image" content="../assets/img/octa-dashboard.webp">
+<meta name="theme-color" content="#f2f4f6">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="../assets/fonts/barlow-semi-condensed-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+<a class="skip" href="#contenu">Aller au contenu</a>
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="../index.html" aria-label="HAMDI Ahmed, accueil">
+      <svg class="brand-mark" viewBox="0 0 30 30" aria-hidden="true"><g fill="none" stroke="#14202e" stroke-width="1.4"><path d="M2 9.5 13 7v16L2 20.5z"/><circle cx="22" cy="15" r="6.5"/><circle cx="22" cy="15" r="3"/><path d="M15.5 15h13M22 8.5v13" stroke-width=".7" stroke-dasharray="2 1.2"/></g></svg>
+      HAMDI Ahmed
+    </a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+    <ul class="nav-links" id="menu">
+      <li><a href="../index.html#etudes" aria-current="page">Études de cas</a></li>
+      <li><a href="../index.html#profil">Profil</a></li>
+      <li><a href="../index.html#parcours">Parcours</a></li>
+      <li><a href="../index.html#competences">Compétences</a></li>
+      <li><a href="../index.html#certifications">Certifications</a></li>
+      <li><a href="../index.html#contact">Contact</a></li>
+    </ul>
+  </div>
+</header>
+<main id="contenu">
+<div class="wrap">
+  <p class="crumbs"><a href="../index.html#etudes">Études de cas</a> / Outil de diagnostic Octalysis</p>
+  <header class="cs-head">
+    <p class="cs-kind">Projet PJT, Arts et Métiers, campus d’Aix-en-Provence, 2025–2026</p>
+    <h1 class="cs-title">Outil de diagnostic de l’engagement sur ligne de production</h1>
+    <p class="cs-lede">Une ligne Lean ne tient que si les opérateurs s’y engagent. Le projet consistait à mesurer cet engagement de façon objective, puis à en faire un outil utilisable dans n’importe quel atelier.</p>
+    <dl class="facts">
+      <div><dt>Cadre</dt><dd>Projet d’ingénierie de 2<sup>e</sup> année, équipe de 4</dd></div>
+      <div><dt>Terrain</dt><dd>Usine école DynEO et entreprise OREXA</dd></div>
+      <div><dt>Méthodes</dt><dd>Modèle Octalysis, échelle de Likert, AHP</dd></div>
+      <div><dt>Outils</dt><dd>Python, Flask, SQLite, Chart.js</dd></div>
+    </dl>
+  </header>
+</div>
+
+<section class="cs-section">
+  <div class="wrap cs-grid">
+    <h2>Le modèle et la première phase</h2>
+    <div class="prose">
+      <p>Le modèle Octalysis de Yu-kai Chou décrit la motivation selon huit leviers, les Core Drives, du sens donné au travail (CD1) jusqu’à la peur de perdre (CD8). Nous l’avons d’abord appliqué à la main, par questionnaires, sur deux situations de l’usine école DynEO : quatre séances de TP d’assemblage de raquettes de neige et trois runs d’un serious game de production.</p>
+      <div class="figs">
+        <figure class="fig"><div class="fig-img"><button class="zoom" type="button" aria-label="Agrandir : Les huit Core Drives du modèle Octalysis."><img src="../assets/img/octa-modele.webp" width="816" height="607" alt="Les huit Core Drives du modèle Octalysis." loading="lazy" decoding="async"></button></div><figcaption>Les huit Core Drives du modèle Octalysis.</figcaption></figure>
+        <figure class="fig"><div class="fig-img"><button class="zoom" type="button" aria-label="Agrandir : La raquette de neige assemblée en TP, support du diagnostic."><img src="../assets/img/octa-raquette.webp" width="522" height="431" alt="La raquette de neige assemblée en TP, support du diagnostic." loading="lazy" decoding="async"></button></div><figcaption>La raquette de neige assemblée en TP, support du diagnostic.</figcaption></figure>
+      </div>
+      <h3>Ce que la phase manuelle a montré</h3>
+      <ul>
+        <li>Au TP1, les leviers dominants sont extrinsèques : pression du temps et peur de l’erreur.</li>
+        <li>Au TP3, l’application de la méthode SMED fait basculer vers des leviers intrinsèques : créativité, collaboration, curiosité.</li>
+        <li>Le serious game suit la même trajectoire, en plus rapide, à mesure que les règles d’organisation (kitting, réimplantation) se mettent en place.</li>
+      </ul>
+      <p>L’engagement n’est donc pas un trait fixe des opérateurs : il dépend de l’organisation du poste. D’où le besoin d’un outil qui le mesure à chaque situation, sans dépouillement manuel.</p>
+    </div>
+  </div>
+</section>
+
+<section class="cs-section">
+  <div class="wrap cs-grid">
+    <h2>Construire un questionnaire fiable<small>Trois questions par levier, soit 24 items, chacun pondéré.</small></h2>
+    <div class="prose">
+      <ol class="steps">
+        <li><div><h3>Découper chaque levier</h3><p>Chaque Core Drive est décomposé en sous-dimensions issues de la littérature, pour couvrir tout le concept.</p></div></li>
+        <li><div><h3>Écrire puis trier les items</h3><p>Cinq formulations candidates par levier ; on écarte les doublons et celles qui mesurent en fait un autre levier. Trois sont retenues, dont une inversée pour détecter les réponses machinales.</p></div></li>
+        <li><div><h3>Pondérer par AHP</h3><p>Comparaisons par paires entre les trois items, calcul du vecteur de priorité et contrôle de cohérence.</p></div></li>
+      </ol>
+      <h3>Exemple : pondération du levier CD1</h3>
+      <div class="table-scroll">
+      <table class="data">
+        <thead><tr><th scope="col">Item</th><th scope="col">Énoncé</th><th scope="col">Type</th><th scope="col" class="num">Poids</th></tr></thead>
+        <tbody>
+          <tr><td>P1-Q1</td><td>Ce que je fais ici a un sens qui dépasse ma propre réussite personnelle.</td><td>Positif</td><td class="num">63,3 %</td></tr>
+          <tr><td>P1-Q2</td><td>Je me sens investi(e) d’une responsabilité particulière dans ce que j’accomplis ici.</td><td>Positif</td><td class="num">26,0 %</td></tr>
+          <tr><td>P1-Q3</td><td>Ce que je fais ici n’a aucune importance au-delà de mes propres intérêts.</td><td>Inversé</td><td class="num">10,7 %</td></tr>
+        </tbody>
+      </table>
+      </div>
+      <p class="note">Ratio de cohérence CR = 0,033, sous le seuil de 0,10 : jugements cohérents. Réponses sur une échelle de Likert de 1 à 5.</p>
+    </div>
+  </div>
+</section>
+
+<section class="cs-section">
+  <div class="wrap cs-grid">
+    <h2>L’application<small>Deux profils : l’opérateur répond, l’intervenant analyse.</small></h2>
+    <div class="prose">
+      <p>L’opérateur répond aux questions regroupées par levier, avec une barre de progression et un champ de remarque facultatif ; il ne voit aucun résultat pendant la saisie, pour ne pas biaiser ses réponses. L’intervenant dispose d’un tableau de bord mis à jour à chaque réponse : octagramme, score global sur 10 (moyenne des huit leviers), classement des leviers et taux de réponse.</p>
+      <div class="figs">
+        <figure class="fig"><div class="fig-img"><button class="zoom" type="button" aria-label="Agrandir : Interface opérateur : questions du levier CD1."><img src="../assets/img/octa-questionnaire.webp" width="678" height="590" alt="Interface opérateur : questions du levier CD1." loading="lazy" decoding="async"></button></div><figcaption>Interface opérateur : questions du levier CD1.</figcaption></figure>
+        <figure class="fig"><div class="fig-img"><button class="zoom" type="button" aria-label="Agrandir : Tableau de bord de l’intervenant, session OREXA."><img src="../assets/img/octa-dashboard.webp" width="1343" height="885" alt="Tableau de bord de l’intervenant, session OREXA." loading="lazy" decoding="async"></button></div><figcaption>Tableau de bord de l’intervenant, session OREXA.</figcaption></figure>
+      </div>
+      <p>Pile technique : Python et Flask côté serveur, base SQLite (utilisateurs, leviers, questions avec leur poids AHP, réponses, historique des scores), interface HTML et CSS, graphiques Chart.js. Un assistant s’appuyant sur l’API Anthropic aide l’intervenant à interpréter les profils.</p>
+    </div>
+  </div>
+</section>
+
+<section class="cs-section">
+  <div class="wrap cs-grid">
+    <h2>Validation sur trois terrains<small>Scores relevés sur les tableaux de bord de l’application.</small></h2>
+    <div>
+      <form class="lab" id="radar" onsubmit="return false">
+        <div class="lab-head"><h3>Profil d’engagement</h3>
+          <div class="seg" role="radiogroup" aria-label="Terrain de validation">
+            <label><input type="radio" name="ctx" value="orexa" checked><span>OREXA</span></label>
+            <label><input type="radio" name="ctx" value="oria"><span>TP Usine École</span></label>
+            <label><input type="radio" name="ctx" value="pjt"><span>Projet PJT</span></label>
+          </div>
+        </div>
+        <div class="lab-body radar-wrap">
+          <div data-radar></div>
+          <div aria-live="polite">
+            <div class="radar-score"><b data-score>5,2</b><span>score global sur 10<br><span class="muted" data-n></span></span></div>
+            <ul class="radar-list" data-list></ul>
+          </div>
+        </div>
+        <noscript><p class="lab-body muted">Graphique interactif indisponible sans JavaScript. OREXA : score 5,2 ; TP Usine École : 6,5 ; projet PJT : 6,3.</p></noscript>
+      </form>
+      <div class="prose">
+        <p>Sur la ligne automobile d’OREXA, le score global est de 5,2/10 avec un profil très contrasté : le sens donné au travail (CD1) est au plus bas à 3,0, tandis que l’imprévisibilité (CD7, 8,7) et la peur de l’erreur (CD8, 8,6) dominent. Le profil traduit un engagement porté par la contrainte plutôt que par le sens, ce qui oriente les pistes d’amélioration vers le lien entre le poste et le produit final.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="cs-section">
+  <div class="wrap cs-grid">
+    <h2>Ce que j’en retiens</h2>
+    <div class="prose">
+      <p>Un projet loin de la CAO, mais au cœur de l’industrialisation : un poste bien conçu doit aussi être un poste où l’opérateur a envie de bien faire. Il m’a appris à transformer une notion qualitative en indicateur mesurable et défendable.</p>
+      <h3>Compétences mobilisées</h3>
+      <ul class="chips"><li>Lean et facteur humain</li><li>Construction de questionnaire</li><li>Méthode AHP</li><li>Analyse de données</li><li>Python, Flask, SQLite</li><li>Travail en équipe</li></ul>
+    </div>
+  </div>
+</section>
+
+<div class="wrap">
+  <nav class="pager" aria-label="Autres études de cas">
+    <a href="impression-3d-bras-robot.html"><span>Étude précédente</span><b>Impression FDM et bras robot</b></a>
+    <a href="moule-injection.html"><span>Étude suivante</span><b>Moule d’injection</b></a>
+  </nav>
+</div>
+
+</main>
+<footer class="footer">
+  <div class="wrap">
+    <span>© <span data-year>2026</span> HAMDI Ahmed. Images, plans et résultats de simulation issus de mes rapports de stage et de projet.</span>
+    <a href="../index.html#contact">Me contacter</a>
+  </div>
+</footer>
+<script src="../assets/js/main.js" defer></script>
+<script src="../assets/js/radar.js" defer></script>
+</body>
+</html>

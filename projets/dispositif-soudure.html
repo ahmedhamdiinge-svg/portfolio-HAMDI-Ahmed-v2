@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dispositif pneumatique pour la soudure HF de fond — HAMDI Ahmed</title>
+<meta name="description" content="Étude de cas : diagnostic d’un poste de soudure haute fréquence bloqué à 80 s et conception d’un outillage pneumatique à 8 vérins pour la ligne Duffel Bag. Projet de fin d’études AD Plast, 2023.">
+<meta property="og:title" content="Dispositif pneumatique pour la soudure HF de fond — HAMDI Ahmed">
+<meta property="og:description" content="Étude de cas : diagnostic d’un poste de soudure haute fréquence bloqué à 80 s et conception d’un outillage pneumatique à 8 vérins pour la ligne Duffel Bag. Projet de fin d’études AD Plast, 2023.">
+<meta property="og:image" content="../assets/img/adp-etape-3.webp">
+<meta name="theme-color" content="#f2f4f6">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="../assets/fonts/barlow-semi-condensed-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+<a class="skip" href="#contenu">Aller au contenu</a>
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="../index.html" aria-label="HAMDI Ahmed, accueil">
+      <svg class="brand-mark" viewBox="0 0 30 30" aria-hidden="true"><g fill="none" stroke="#14202e" stroke-width="1.4"><path d="M2 9.5 13 7v16L2 20.5z"/><circle cx="22" cy="15" r="6.5"/><circle cx="22" cy="15" r="3"/><path d="M15.5 15h13M22 8.5v13" stroke-width=".7" stroke-dasharray="2 1.2"/></g></svg>
+      HAMDI Ahmed
+    </a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+    <ul class="nav-links" id="menu">
+      <li><a href="../index.html#etudes" aria-current="page">Études de cas</a></li>
+      <li><a href="../index.html#profil">Profil</a></li>
+      <li><a href="../index.html#parcours">Parcours</a></li>
+      <li><a href="../index.html#competences">Compétences</a></li>
+      <li><a href="../index.html#certifications">Certifications</a></li>
+      <li><a href="../index.html#contact">Contact</a></li>
+    </ul>
+  </div>
+</header>
+<main id="contenu">
+<div class="wrap">
+  <p class="crumbs"><a href="../index.html#etudes">Études de cas</a> / Dispositif de soudure HF</p>
+  <header class="cs-head">
+    <p class="cs-kind">Projet de fin d’études, AD Plast, 2023</p>
+    <h1 class="cs-title">Dispositif pneumatique pour la soudure HF de fond</h1>
+    <p class="cs-lede">Sur la ligne de sacs étanches « Duffel Bag », la soudure du fond prenait deux fois plus de temps que les autres postes et une soudure ratée envoyait le sac entier au rebut. Il fallait comprendre pourquoi, puis outiller le poste.</p>
+    <dl class="facts">
+      <div><dt>Entreprise</dt><dd>AD Plast, Bizerte</dd></div>
+      <div><dt>Cadre</dt><dd>Projet de fin d’études de licence, en binôme</dd></div>
+      <div><dt>Durée</dt><dd>4 mois, février à mai 2023</dd></div>
+      <div><dt>Outils</dt><dd>SOLIDWORKS, QQOQCCP, 5M, Pareto, analyse fonctionnelle</dd></div>
+    </dl>
+  </header>
+  <figure class="fig"><div class="fig-img"><button class="zoom" type="button" aria-label="Agrandir : Le dispositif monté sur la table de la presse HF 154. Quatre vérins de serrage, quatre vérins de pliage, plateau d’aspiration et d’évacuation."><img src="../assets/img/adp-integration-iso.webp" width="546" height="441" alt="Le dispositif monté sur la table de la presse HF 154. Quatre vérins de serrage, quatre vérins de pliage, plateau d’aspiration et d’évacuation." loading="lazy" decoding="async"></button></div><figcaption><b>Le dispositif monté sur la table de la presse HF 154.</b> Quatre vérins de serrage, quatre vérins de pliage, plateau d’aspiration et d’évacuation.</figcaption></figure>
+</div>
+
+<section class="cs-section">
+  <div class="wrap cs-grid">
+    <h2>Le poste avant intervention</h2>
+    <div class="prose">
+      <p>Le sac est fabriqué en trois contenances, 5, 10 et 30 litres, avec des fonds de Ø 160, 180 et 260 mm. Au poste de soudure de fond, l’opérateur enfilait le corps du sac sur un outil fixe, mesurait à l’œil la longueur à replier, posait le fond, le maintenait à la main, puis lançait la soudure haute fréquence.</p>
+      <div class="figs three">
+        <figure class="fig"><div class="fig-img"><button class="zoom" type="button" aria-label="Agrandir : L’article : sac étanche Duffel Bag."><img src="../assets/img/adp-article.webp" width="319" height="226" alt="L’article : sac étanche Duffel Bag." loading="lazy" decoding="async"></button></div><figcaption>L’article : sac étanche Duffel Bag.</figcaption></figure>
+        <figure class="fig"><div class="fig-img"><button class="zoom" type="button" aria-label="Agrandir : L’outil existant : le corps est positionné et tenu à la main."><img src="../assets/img/adp-outil-existant.webp" width="335" height="275" alt="L’outil existant : le corps est positionné et tenu à la main." loading="lazy" decoding="async"></button></div><figcaption>L’outil existant : le corps est positionné et tenu à la main.</figcaption></figure>
+        <figure class="fig"><div class="fig-img"><button class="zoom" type="button" aria-label="Agrandir : Défaut de soudure de fond : le sac part au rebut."><img src="../assets/img/adp-defaut-2.webp" width="656" height="331" alt="Défaut de soudure de fond : le sac part au rebut." loading="lazy" decoding="async"></button></div><figcaption>Défaut de soudure de fond : le sac part au rebut.</figcaption></figure>
+      </div>
+      <h3>Temps moyen par poste de la ligne</h3>
+      <p>Le chronométrage de chaque étape de fabrication montre un goulot net : la soudure de fond dure 80 s quand les autres postes se situent entre 28 et 40 s. Un stock d’encours se forme en amont du poste et les postes aval attendent.</p>
+      <div class="lab" data-hbar data-unit="s" data-max="80" data-ticks="4" data-label-width="250" data-title="Temps moyen de chaque poste de la ligne Duffel Bag, la soudure de fond atteint 80 secondes">
+        <div class="lab-head"><h3>Chronométrage des postes</h3><p>Moyennes mesurées, en secondes</p></div>
+        <div class="lab-body">
+          <table class="data">
+            <thead><tr><th scope="col">Poste</th><th scope="col" class="num">Temps moyen</th></tr></thead>
+            <tbody>
+              <tr><td>Soudure format et patchs</td><td class="num">39</td></tr>
+              <tr><td>Soudure latérale partielle</td><td class="num">40</td></tr>
+              <tr data-hi><td>Soudure de fond</td><td class="num">80</td></tr>
+              <tr><td>Terminaison soudure latérale</td><td class="num">35</td></tr>
+              <tr><td>Soudure du patch final</td><td class="num">28</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="cs-section">
+  <div class="wrap cs-grid">
+    <h2>Diagnostic<small>Deux questions séparées : pourquoi la soudure est-elle ratée, et où passe le temps ?</small></h2>
+    <div class="prose">
+      <ol class="steps">
+        <li><div><h3>Cadrer le problème</h3><p>QQOQCCP sur le poste de soudure de fond.</p></div></li>
+        <li><div><h3>Causes de non-qualité</h3><p>Diagramme d’Ishikawa construit à partir du suivi quotidien des machines, classé selon les 5M.</p></div></li>
+        <li><div><h3>Causes de lenteur</h3><p>Décomposition du cycle en cinq opérations chronométrées, puis diagramme de Pareto.</p></div></li>
+      </ol>
+      <div class="lab" data-hbar data-unit="s" data-max="32" data-ticks="4" data-label-width="200" data-title="Pareto des opérations du cycle de soudure de fond : mise en place 32 s, pliage 22 s, évacuation 14 s, soudure 12 s, mouvements inutiles 8 s">
+        <div class="lab-head"><h3>Pareto du cycle de soudure de fond</h3><p>Temps par opération et cumul</p></div>
+        <div class="lab-body">
+          <table class="data">
+            <thead><tr><th scope="col">Opération</th><th scope="col" class="num">Temps</th><th scope="col" class="num">Cumul</th></tr></thead>
+            <tbody>
+              <tr data-hi><td>Mise en place et réglage</td><td class="num">32</td><td class="num">cumul 36 %</td></tr>
+              <tr data-hi><td>Pliage</td><td class="num">22</td><td class="num">cumul 61 %</td></tr>
+              <tr data-hi><td>Évacuation</td><td class="num">14</td><td class="num">cumul 77 %</td></tr>
+              <tr><td>Soudure</td><td class="num">12</td><td class="num">cumul 91 %</td></tr>
+              <tr><td>Mouvements inutiles</td><td class="num">8</td><td class="num">cumul 100 %</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+      <p>La soudure elle-même ne compte que pour 12 s. Trois opérations manuelles autour d’elle, mise en place, pliage et évacuation, représentent 77 % du temps : c’est sur elles que le dispositif doit agir.</p>
+    </div>
+  </div>
+</section>
+
+<section class="cs-section">
+  <div class="wrap cs-grid">
+    <h2>De l’outil existant au dispositif</h2>
+    <div class="prose">
+      <p>L’analyse fonctionnelle (bête à cornes, diagramme pieuvre, FAST) a traduit chaque perte de temps en fonction technique, puis en solution choisie parmi plusieurs variantes.</p>
+      <div class="table-scroll">
+      <table class="data">
+        <thead><tr><th scope="col">Opération</th><th scope="col">Avant : outil fixe</th><th scope="col">Après : dispositif conçu</th></tr></thead>
+        <tbody>
+          <tr><td>Mise en place</td><td>Longueur à replier estimée à l’œil, corps tenu à la main</td><td>Gabarit de mesure transparent, puis serrage du corps par 4 vérins</td></tr>
+          <tr><td>Plaquage du fond</td><td>Fond posé et vérifié à la main</td><td>Aspiration à travers le plateau pour plaquer le fond</td></tr>
+          <tr><td>Pliage</td><td>Rabattage manuel autour de l’outil</td><td>Rabattage par 4 vérins de pliage, sortie simultanée</td></tr>
+          <tr><td>Évacuation</td><td>Sac retiré à la main</td><td>Éjection par air comprimé après soudure</td></tr>
+        </tbody>
+      </table>
+      </div>
+      <div class="figs">
+        <figure class="fig"><div class="fig-img"><button class="zoom" type="button" aria-label="Agrandir : Principe retenu : quatre vérins de serrage répartis autour du fond."><img src="../assets/img/adp-principe-serrage.webp" width="386" height="348" alt="Principe retenu : quatre vérins de serrage répartis autour du fond." loading="lazy" decoding="async"></button></div><figcaption>Principe retenu : quatre vérins de serrage répartis autour du fond.</figcaption></figure>
+        <figure class="fig"><div class="fig-img"><button class="zoom" type="button" aria-label="Agrandir : Vue éclatée repérée : vérins, plaques de serrage et de pliage, plateaux, bases, gabarit."><img src="../assets/img/adp-dispositif-nomenclature.webp" width="682" height="607" alt="Vue éclatée repérée : vérins, plaques de serrage et de pliage, plateaux, bases, gabarit." loading="lazy" decoding="async"></button></div><figcaption>Vue éclatée repérée : vérins, plaques de serrage et de pliage, plateaux, bases, gabarit.</figcaption></figure>
+      </div>
+      <p>La conception tient compte de l’ergonomie du poste : hauteur de travail, champ visuel de l’opérateur et encombrement sur la table de la presse HF 154.</p>
+      <div class="figs">
+        <figure class="fig"><div class="fig-img"><button class="zoom" type="button" aria-label="Agrandir : Vérification du champ visuel de l’opérateur."><img src="../assets/img/adp-ergonomie-1.webp" width="430" height="326" alt="Vérification du champ visuel de l’opérateur." loading="lazy" decoding="async"></button></div><figcaption>Vérification du champ visuel de l’opérateur.</figcaption></figure>
+        <figure class="fig"><div class="fig-img"><button class="zoom" type="button" aria-label="Agrandir : Posture de travail devant la presse."><img src="../assets/img/adp-ergonomie-2.webp" width="483" height="521" alt="Posture de travail devant la presse." loading="lazy" decoding="async"></button></div><figcaption>Posture de travail devant la presse.</figcaption></figure>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="cs-section">
+  <div class="wrap cs-grid">
+    <h2>Fonctionnement du dispositif<small>Séquence tirée du mode opératoire du rapport. Lancer la lecture ou choisir une étape.</small></h2>
+    <div>
+      <div class="lab">
+        <div class="lab-head"><h3>Préparation de l’article</h3><p>6 étapes</p></div>
+        <div class="player" data-delay="3600">
+          <div class="player-side">
+            <ol class="player-list">
+              <li data-img="../assets/img/adp-etape-1.webp" data-alt="Mise en position du corps"><button type="button"><span><b>Mise en position du corps</b>L’opérateur enfile le corps de l’article sur le dispositif.<img src="../assets/img/adp-etape-1.webp" width="510" height="481" alt="Mise en position du corps" loading="lazy" decoding="async" class="step-img"></span></button></li>
+              <li data-img="../assets/img/adp-etape-2.webp" data-alt="Gabarit de mesure"><button type="button"><span><b>Gabarit de mesure</b>Le gabarit fixe la longueur à replier, sans mesure.<img src="../assets/img/adp-etape-2.webp" width="497" height="470" alt="Gabarit de mesure" loading="lazy" decoding="async" class="step-img"></span></button></li>
+              <li data-img="../assets/img/adp-etape-3.webp" data-alt="Serrage"><button type="button"><span><b>Serrage</b>Les tiges des 4 vérins de serrage sortent ensemble et immobilisent le corps.<img src="../assets/img/adp-etape-3.webp" width="498" height="473" alt="Serrage" loading="lazy" decoding="async" class="step-img"></span></button></li>
+              <li data-img="../assets/img/adp-etape-4.webp" data-alt="Mise en position du fond"><button type="button"><span><b>Mise en position du fond</b>Le fond est posé, l’aspiration le plaque sur le plateau.<img src="../assets/img/adp-etape-4.webp" width="490" height="463" alt="Mise en position du fond" loading="lazy" decoding="async" class="step-img"></span></button></li>
+              <li data-img="../assets/img/adp-etape-5.webp" data-alt="Pliage"><button type="button"><span><b>Pliage</b>Les 4 vérins de pliage sortent ensemble et rabattent le corps sur le fond.<img src="../assets/img/adp-etape-5.webp" width="484" height="456" alt="Pliage" loading="lazy" decoding="async" class="step-img"></span></button></li>
+              <li data-img="../assets/img/adp-etape-6.webp" data-alt="Évacuation"><button type="button"><span><b>Évacuation</b>Après la soudure, l’air comprimé éjecte l’article.<img src="../assets/img/adp-etape-6.webp" width="493" height="461" alt="Évacuation" loading="lazy" decoding="async" class="step-img"></span></button></li>
+            </ol>
+          </div>
+        </div>
+      </div>
+      <div class="lab">
+        <div class="lab-head"><h3>Cycle de soudure sur la presse HF 154</h3><p>5 vues</p></div>
+        <div class="player" data-delay="3600">
+          <div class="player-side">
+            <ol class="player-list">
+              <li data-img="../assets/img/adp-cycle-1.webp" data-alt="Article prêt"><button type="button"><span><b>Article prêt</b>Corps et fond sont en place dans le dispositif.<img src="../assets/img/adp-cycle-1.webp" width="992" height="512" alt="Article prêt" loading="lazy" decoding="async" class="step-img"></span></button></li>
+              <li data-img="../assets/img/adp-cycle-2.webp" data-alt="Avance de la table"><button type="button"><span><b>Avance de la table</b>La table avance en fin de course : l’axe de l’électrode et celui du dispositif doivent être coaxiaux.<img src="../assets/img/adp-cycle-2.webp" width="1094" height="557" alt="Avance de la table" loading="lazy" decoding="async" class="step-img"></span></button></li>
+              <li data-img="../assets/img/adp-cycle-3.webp" data-alt="Descente à 5 mm"><button type="button"><span><b>Descente à 5 mm</b>Le vérin de la presse descend jusqu’à 5 mm du dispositif et s’y arrête une seconde ; les vérins de pliage reculent.<img src="../assets/img/adp-cycle-3.webp" width="1185" height="597" alt="Descente à 5 mm" loading="lazy" decoding="async" class="step-img"></span></button></li>
+              <li data-img="../assets/img/adp-cycle-4.webp" data-alt="Soudure"><button type="button"><span><b>Soudure</b>Le vérin poursuit sa course ; l’électrode touche le corps et le fond, la soudure se fait.<img src="../assets/img/adp-cycle-4.webp" width="1244" height="601" alt="Soudure" loading="lazy" decoding="async" class="step-img"></span></button></li>
+              <li data-img="../assets/img/adp-cycle-5.webp" data-alt="Dégagement"><button type="button"><span><b>Dégagement</b>Le vérin de la presse remonte en position initiale, l’opérateur ramène la table et le cycle recommence.<img src="../assets/img/adp-cycle-5.webp" width="992" height="512" alt="Dégagement" loading="lazy" decoding="async" class="step-img"></span></button></li>
+            </ol>
+          </div>
+        </div>
+      </div>
+      <div class="figs">
+        <figure class="fig"><div class="fig-img"><button class="zoom" type="button" aria-label="Agrandir : Schéma pneumatique de commande des vérins."><img src="../assets/img/adp-pneumatique.webp" width="326" height="510" alt="Schéma pneumatique de commande des vérins." loading="lazy" decoding="async"></button></div><figcaption>Schéma pneumatique de commande des vérins.</figcaption></figure>
+        <figure class="fig"><div class="fig-img"><button class="zoom" type="button" aria-label="Agrandir : Vue en coupe : l’article en place dans le dispositif."><img src="../assets/img/adp-coupe.webp" width="666" height="367" alt="Vue en coupe : l’article en place dans le dispositif." loading="lazy" decoding="async"></button></div><figcaption>Vue en coupe : l’article en place dans le dispositif.</figcaption></figure>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="cs-section">
+  <div class="wrap cs-grid">
+    <h2>Résultats et limites</h2>
+    <div class="prose">
+      <div class="results">
+        <div><b>80 s</b><span>temps du poste goulot, mesuré avant intervention</span></div>
+        <div><b>77 %</b><span>du cycle concerné par la mise en place, le pliage et l’évacuation</span></div>
+        <div><b>8</b><span>vérins pneumatiques : 4 de serrage, 4 de pliage</span></div>
+        <div><b>8</b><span>plans cotés livrés</span></div>
+      </div>
+      <div class="callout"><p>Le rapport ne donne pas de temps de cycle mesuré avec le nouveau dispositif : le gain porte sur les trois opérations manuelles identifiées par le Pareto. Il souligne aussi une limite : la table de la presse HF 154 n’est pas réglable en hauteur, ce qui la rend peu adaptée aux sacs de grande taille.</p></div>
+      <h3>Dossier de plans</h3>
+      <ul class="drawings">
+        <li><button class="zoom" type="button" data-full="../assets/img/adp-pl01-assemblage.webp" aria-label="Agrandir le plan d'assemblage total"><img src="../assets/img/adp-pl01-assemblage-mini.webp" width="640" height="453" alt="Plan d&#x27;assemblage total" decoding="async"></button><div><b>Assemblage total</b><span>PL-01, A3</span></div></li>
+        <li><button class="zoom" type="button" data-full="../assets/img/adp-pl02-base-inferieure.webp" aria-label="Agrandir le plan de la base inférieure"><img src="../assets/img/adp-pl02-base-inferieure-mini.webp" width="452" height="640" alt="Plan de la base inférieure" decoding="async"></button><div><b>Base inférieure</b><span>PL-02, A4</span></div></li>
+        <li><button class="zoom" type="button" data-full="../assets/img/adp-pl03-base-superieure.webp" aria-label="Agrandir le plan de la base supérieure"><img src="../assets/img/adp-pl03-base-superieure-mini.webp" width="640" height="453" alt="Plan de la base supérieure" decoding="async"></button><div><b>Base supérieure</b><span>PL-03, A4</span></div></li>
+        <li><button class="zoom" type="button" data-full="../assets/img/adp-pl04-plaque-serrage.webp" aria-label="Agrandir le plan de la plaque de serrage"><img src="../assets/img/adp-pl04-plaque-serrage-mini.webp" width="452" height="640" alt="Plan de la plaque de serrage" decoding="async"></button><div><b>Plaque de serrage</b><span>PL-04, A4</span></div></li>
+        <li><button class="zoom" type="button" data-full="../assets/img/adp-pl05-plaque-pliage.webp" aria-label="Agrandir le plan de la plaque de pliage"><img src="../assets/img/adp-pl05-plaque-pliage-mini.webp" width="452" height="640" alt="Plan de la plaque de pliage" decoding="async"></button><div><b>Plaque de pliage</b><span>PL-05, A4</span></div></li>
+        <li><button class="zoom" type="button" data-full="../assets/img/adp-pl06-electrode.webp" aria-label="Agrandir le plan de l'électrode"><img src="../assets/img/adp-pl06-electrode-mini.webp" width="452" height="640" alt="Plan de l&#x27;électrode" decoding="async"></button><div><b>Électrode</b><span>PL-06, A4</span></div></li>
+        <li><button class="zoom" type="button" data-full="../assets/img/adp-pl07-plateau-aspiration.webp" aria-label="Agrandir le plan du plateau d'aspiration-évacuation"><img src="../assets/img/adp-pl07-plateau-aspiration-mini.webp" width="640" height="453" alt="Plan du plateau d&#x27;aspiration-évacuation" decoding="async"></button><div><b>Plateau d’aspiration-évacuation</b><span>PL-07, A3</span></div></li>
+        <li><button class="zoom" type="button" data-full="../assets/img/adp-pl08-plateau-pieds.webp" aria-label="Agrandir le plan du plateau d'assemblage des pieds"><img src="../assets/img/adp-pl08-plateau-pieds-mini.webp" width="452" height="640" alt="Plan du plateau d&#x27;assemblage des pieds" decoding="async"></button><div><b>Plateau d’assemblage des pieds</b><span>PL-08, A4</span></div></li>
+      </ul>
+      <h3>Compétences mobilisées</h3>
+      <ul class="chips"><li>Chronométrage</li><li>QQOQCCP, 5M, Ishikawa, Pareto</li><li>Analyse fonctionnelle, FAST</li><li>Conception d’outillage</li><li>Pneumatique</li><li>Ergonomie du poste</li><li>Mise en plan SOLIDWORKS</li></ul>
+    </div>
+  </div>
+</section>
+
+<div class="wrap">
+  <nav class="pager" aria-label="Autres études de cas">
+    <a href="moule-injection.html"><span>Étude précédente</span><b>Moule d’injection</b></a>
+    <a href="convoyeur-bi-etage.html"><span>Étude suivante</span><b>Convoyeur bi-étage</b></a>
+  </nav>
+</div>
+
+</main>
+<footer class="footer">
+  <div class="wrap">
+    <span>© <span data-year>2026</span> HAMDI Ahmed. Images, plans et résultats de simulation issus de mes rapports de stage et de projet.</span>
+    <a href="../index.html#contact">Me contacter</a>
+  </div>
+</footer>
+<script src="../assets/js/main.js" defer></script>
+<script src="../assets/js/charts.js" defer></script>
+</body>
+</html>

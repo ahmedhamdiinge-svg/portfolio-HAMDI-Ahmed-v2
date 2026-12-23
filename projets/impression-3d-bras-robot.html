@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Paramètres d’impression FDM et bras robot 5 axes — HAMDI Ahmed</title>
+<meta name="description" content="Étude de cas : plan d’expériences Box-Behnken sur 4 paramètres d’impression 3D FDM (27 éprouvettes PLA, traction et flexion, ANOVA), puis conception et réalisation d’un bras manipulateur 5 axes imprimé. Projet métier, ENI Bizerte, 2024–2025.">
+<meta property="og:title" content="Paramètres d’impression FDM et bras robot 5 axes — HAMDI Ahmed">
+<meta property="og:description" content="Étude de cas : plan d’expériences Box-Behnken sur 4 paramètres d’impression 3D FDM (27 éprouvettes PLA, traction et flexion, ANOVA), puis conception et réalisation d’un bras manipulateur 5 axes imprimé. Projet métier, ENI Bizerte, 2024–2025.">
+<meta property="og:image" content="../assets/img/robot-axes.webp">
+<meta name="theme-color" content="#f2f4f6">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="../assets/fonts/barlow-semi-condensed-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+<a class="skip" href="#contenu">Aller au contenu</a>
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="../index.html" aria-label="HAMDI Ahmed, accueil">
+      <svg class="brand-mark" viewBox="0 0 30 30" aria-hidden="true"><g fill="none" stroke="#14202e" stroke-width="1.4"><path d="M2 9.5 13 7v16L2 20.5z"/><circle cx="22" cy="15" r="6.5"/><circle cx="22" cy="15" r="3"/><path d="M15.5 15h13M22 8.5v13" stroke-width=".7" stroke-dasharray="2 1.2"/></g></svg>
+      HAMDI Ahmed
+    </a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+    <ul class="nav-links" id="menu">
+      <li><a href="../index.html#etudes" aria-current="page">Études de cas</a></li>
+      <li><a href="../index.html#profil">Profil</a></li>
+      <li><a href="../index.html#parcours">Parcours</a></li>
+      <li><a href="../index.html#competences">Compétences</a></li>
+      <li><a href="../index.html#certifications">Certifications</a></li>
+      <li><a href="../index.html#contact">Contact</a></li>
+    </ul>
+  </div>
+</header>
+<main id="contenu">
+<div class="wrap">
+  <p class="crumbs"><a href="../index.html#etudes">Études de cas</a> / Impression FDM et bras robot</p>
+  <header class="cs-head">
+    <p class="cs-kind">Projet métier, ENI de Bizerte, 2024–2025</p>
+    <h1 class="cs-title">Paramètres d’impression FDM et bras robot 5 axes</h1>
+    <p class="cs-lede">Quels réglages d’imprimante rendent une pièce en PLA vraiment résistante ? Nous l’avons mesuré sur 27 éprouvettes, puis appliqué à un bras manipulateur entièrement imprimé.</p>
+    <dl class="facts">
+      <div><dt>Cadre</dt><dd>Projet académique, équipe de 3 étudiants</dd></div>
+      <div><dt>Durée</dt><dd>Décembre 2024 à mai 2025</dd></div>
+      <div><dt>Méthodes</dt><dd>Box-Behnken, analyse relationnelle grise, ANOVA, surface de réponse</dd></div>
+      <div><dt>Outils</dt><dd>SOLIDWORKS, Minitab, Arduino</dd></div>
+    </dl>
+  </header>
+</div>
+
+<section class="cs-section">
+  <div class="wrap cs-grid">
+    <h2>Plan d’expériences</h2>
+    <div class="prose">
+      <p>Quatre paramètres, trois niveaux chacun. Un plan factoriel complet aurait demandé 81 essais ; le plan de Box-Behnken n’en exige que 25, auxquels s’ajoutent deux répétitions du point central pour vérifier la répétabilité, soit 27 éprouvettes en traction et 27 en flexion trois points.</p>
+      <div class="table-scroll">
+      <table class="data">
+        <thead><tr><th scope="col">Facteur</th><th scope="col" class="num">Niveau −1</th><th scope="col" class="num">Niveau 0</th><th scope="col" class="num">Niveau +1</th></tr></thead>
+        <tbody>
+          <tr><td>A, épaisseur de couche</td><td class="num">0,1 mm</td><td class="num">0,2 mm</td><td class="num">0,3 mm</td></tr>
+          <tr><td>B, densité de remplissage</td><td class="num">60 %</td><td class="num">80 %</td><td class="num">100 %</td></tr>
+          <tr><td>C, angle de trame</td><td class="num">0°</td><td class="num">45°</td><td class="num">90°</td></tr>
+          <tr><td>D, vitesse d’impression</td><td class="num">40 mm/s</td><td class="num">50 mm/s</td><td class="num">60 mm/s</td></tr>
+        </tbody>
+      </table>
+      </div>
+      <p class="note">Paramètres fixes : extrusion à 205 °C, plateau à 60 °C, buse de 0,4 mm, remplissage en lignes, 2 parois.</p>
+      <div class="figs">
+        <figure class="fig"><div class="fig-img"><button class="zoom" type="button" aria-label="Agrandir : Éprouvette de traction : longueur 150 mm, épaisseur 4 mm."><img src="../assets/img/fdm-eprouvette.webp" width="645" height="294" alt="Éprouvette de traction : longueur 150 mm, épaisseur 4 mm." loading="lazy" decoding="async"></button></div><figcaption>Éprouvette de traction : longueur 150 mm, épaisseur 4 mm.</figcaption></figure>
+        <figure class="fig"><div class="fig-img"><button class="zoom" type="button" aria-label="Agrandir : Les 27 éprouvettes de traction imprimées."><img src="../assets/img/fdm-eprouvettes.webp" width="790" height="221" alt="Les 27 éprouvettes de traction imprimées." loading="lazy" decoding="async"></button></div><figcaption>Les 27 éprouvettes de traction imprimées.</figcaption></figure>
+        <figure class="fig"><div class="fig-img"><button class="zoom" type="button" aria-label="Agrandir : Essai de traction sur machine Ibertest."><img src="../assets/img/fdm-essai-traction.webp" width="348" height="404" alt="Essai de traction sur machine Ibertest." loading="lazy" decoding="async"></button></div><figcaption>Essai de traction sur machine Ibertest.</figcaption></figure>
+        <figure class="fig"><div class="fig-img"><button class="zoom" type="button" aria-label="Agrandir : Essai de flexion trois points."><img src="../assets/img/fdm-essai-flexion.webp" width="354" height="436" alt="Essai de flexion trois points." loading="lazy" decoding="async"></button></div><figcaption>Essai de flexion trois points.</figcaption></figure>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="cs-section">
+  <div class="wrap cs-grid">
+    <h2>Ce que montrent les essais<small>Quatre réponses mesurées : résistance et module, en traction et en flexion.</small></h2>
+    <div>
+      <div class="lab">
+        <div class="lab-head"><h3>Résistance en traction selon la densité</h3><p>27 essais, trait : moyenne par niveau</p></div>
+        <div class="lab-body"><div id="doe-scatter"></div><noscript><p class="muted">Le graphique nécessite JavaScript.</p></noscript></div>
+      </div>
+      <div class="prose">
+        <p>Les quatre réponses ont été combinées en un seul indicateur, le grade relationnel gris (GRG), puis analysées par ANOVA. Le modèle réduit explique 95,33 % de la variabilité (R² ajusté 93,92 %, R² prédit 91,76 %).</p>
+      </div>
+      <div class="lab" data-hbar data-unit="%" data-max="65" data-ticks="5" data-label-width="230" data-title="Contribution des termes du modèle au GRG en traction : la densité de remplissage domine avec 63,49 %">
+        <div class="lab-head"><h3>Contribution de chaque terme, traction</h3><p>ANOVA du GRG</p></div>
+        <div class="lab-body">
+          <table class="data">
+            <thead><tr><th scope="col">Terme</th><th scope="col" class="num">Contribution</th></tr></thead>
+            <tbody>
+              <tr data-hi><td>Densité de remplissage</td><td class="num">63,49</td></tr>
+              <tr><td>Angle de trame</td><td class="num">14,93</td></tr>
+              <tr><td>Angle de trame²</td><td class="num">7,47</td></tr>
+              <tr><td>Densité de remplissage²</td><td class="num">5,72</td></tr>
+              <tr><td>Épaisseur de couche²</td><td class="num">3,63</td></tr>
+              <tr><td>Vitesse d’impression²</td><td class="num">0,09</td></tr>
+              <tr><td>Erreur résiduelle</td><td class="num">4,67</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="cs-section">
+  <div class="wrap cs-grid">
+    <h2>Explorer le modèle<small>Choisir un niveau par facteur. Le GRG prédit vient de l’équation du rapport ; si la combinaison a été testée, les mesures s’affichent.</small></h2>
+    <div>
+      <div class="lab">
+        <div class="lab-head"><h3>Modèle du GRG en traction</h3><p>GRG = 0,4689 + 0,1917 B − 0,0930 C − 0,0260 A² + 0,0985 B² + 0,0895 C² − 0,0106 D²</p></div>
+        <form class="lab-body doe" id="doe" onsubmit="return false">
+          <div>
+            <fieldset class="factor"><legend>A <span>épaisseur de couche</span></legend><div class="seg">
+              <label><input type="radio" name="A" value="-1"><span>0,1 mm</span></label><label><input type="radio" name="A" value="0" checked><span>0,2 mm</span></label><label><input type="radio" name="A" value="1"><span>0,3 mm</span></label></div></fieldset>
+            <fieldset class="factor"><legend>B <span>densité de remplissage</span></legend><div class="seg">
+              <label><input type="radio" name="B" value="-1"><span>60 %</span></label><label><input type="radio" name="B" value="0" checked><span>80 %</span></label><label><input type="radio" name="B" value="1"><span>100 %</span></label></div></fieldset>
+            <fieldset class="factor"><legend>C <span>angle de trame</span></legend><div class="seg">
+              <label><input type="radio" name="C" value="-1"><span>0°</span></label><label><input type="radio" name="C" value="0" checked><span>45°</span></label><label><input type="radio" name="C" value="1"><span>90°</span></label></div></fieldset>
+            <fieldset class="factor"><legend>D <span>vitesse d’impression</span></legend><div class="seg">
+              <label><input type="radio" name="D" value="-1"><span>40</span></label><label><input type="radio" name="D" value="0" checked><span>50</span></label><label><input type="radio" name="D" value="1"><span>60 mm/s</span></label></div></fieldset>
+          </div>
+          <div aria-live="polite">
+            <p class="muted" style="margin:0" data-desc></p>
+            <div class="gauge"><div class="gauge-val" data-out>–</div><div class="gauge-bar"><i></i></div><div class="gauge-scale"><span>0</span><span>GRG prédit, plus haut = meilleur compromis</span><span>1</span></div></div>
+            <div class="measured" data-measured></div>
+          </div>
+        </form>
+      </div>
+      <div class="callout"><p><b>Réglage retenu :</b> couche de 0,2 mm, remplissage à 100 %, angle de trame de 0°, vitesse de 50 mm/s. C’est la même combinaison pour la traction et pour la flexion.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="cs-section">
+  <div class="wrap cs-grid">
+    <h2>Application : bras manipulateur 5 axes</h2>
+    <div class="prose">
+      <p>Toutes les pièces mécaniques du bras, base, segments et pince, ont été modélisées sous SOLIDWORKS, exportées en STL et imprimées en PLA à 100 % de remplissage et 0,2 mm de couche. L’orientation de chaque pièce sur le plateau a été choisie pour limiter les supports et les déformations.</p>
+      <div class="results">
+        <div><b>5 axes</b><span>et une pince à engrenages</span></div>
+        <div><b>14</b><span>pièces imprimées en PLA</span></div>
+        <div><b>44 h 41</b><span>d’impression au total</span></div>
+        <div><b>144,65 m</b><span>de filament consommés</span></div>
+      </div>
+      <div class="figs">
+        <figure class="fig"><div class="fig-img"><button class="zoom" type="button" aria-label="Agrandir : Les cinq axes de rotation du bras."><img src="../assets/img/robot-axes.webp" width="639" height="591" alt="Les cinq axes de rotation du bras." loading="lazy" decoding="async"></button></div><figcaption>Les cinq axes de rotation du bras.</figcaption></figure>
+        <figure class="fig"><div class="fig-img"><button class="zoom" type="button" aria-label="Agrandir : Schéma cinématique utilisé pour le modèle de Denavit-Hartenberg."><img src="../assets/img/robot-dh.webp" width="979" height="724" alt="Schéma cinématique utilisé pour le modèle de Denavit-Hartenberg." loading="lazy" decoding="async"></button></div><figcaption>Schéma cinématique utilisé pour le modèle de Denavit-Hartenberg.</figcaption></figure>
+        <figure class="fig"><div class="fig-img"><button class="zoom" type="button" aria-label="Agrandir : Pince : engrenage principal, engrenage secondaire, doigts et biellettes."><img src="../assets/img/robot-pince.webp" width="335" height="219" alt="Pince : engrenage principal, engrenage secondaire, doigts et biellettes." loading="lazy" decoding="async"></button></div><figcaption>Pince : engrenage principal, engrenage secondaire, doigts et biellettes.</figcaption></figure>
+        <figure class="fig"><div class="fig-img"><button class="zoom" type="button" aria-label="Agrandir : Base du bras."><img src="../assets/img/robot-base.webp" width="315" height="263" alt="Base du bras." loading="lazy" decoding="async"></button></div><figcaption>Base du bras.</figcaption></figure>
+      </div>
+      <h3>Modélisation cinématique</h3>
+      <p>La position et l’orientation de la pince sont calculées par la convention de Denavit-Hartenberg : une matrice homogène par articulation, multipliées dans l’ordre de la chaîne. L’orientation est ensuite convertie en angles d’Euler, et la cinématique inverse donne les angles articulaires pour atteindre une cible.</p>
+      <div class="table-scroll">
+      <table class="data">
+        <thead><tr><th scope="col">Segment</th><th scope="col" class="num">a<sub>i</sub></th><th scope="col" class="num">α<sub>i</sub></th><th scope="col" class="num">d<sub>i</sub></th><th scope="col" class="num">θ<sub>i</sub></th></tr></thead>
+        <tbody>
+          <tr><td>1</td><td class="num">a<sub>1</sub></td><td class="num">90°</td><td class="num">0</td><td class="num">θ<sub>1</sub></td></tr>
+          <tr><td>2</td><td class="num">a<sub>2</sub></td><td class="num">0</td><td class="num">0</td><td class="num">θ<sub>2</sub></td></tr>
+          <tr><td>3</td><td class="num">0</td><td class="num">90°</td><td class="num">0</td><td class="num">θ<sub>3</sub></td></tr>
+          <tr><td>4</td><td class="num">0</td><td class="num">90°</td><td class="num">d<sub>4</sub></td><td class="num">θ<sub>4</sub></td></tr>
+          <tr><td>5</td><td class="num">a<sub>5</sub></td><td class="num">0</td><td class="num">0</td><td class="num">θ<sub>5</sub></td></tr>
+        </tbody>
+      </table>
+      </div>
+      <h3>Commande</h3>
+      <p>Une carte Arduino Mega 2560 pilote les servomoteurs MG996R des axes principaux et SG90 du poignet et de la pince. Les ordres arrivent par Bluetooth (module HC-05) depuis une application Android programmée par blocs. Le programme limite la vitesse des servos en avançant par petits incréments, et permet d’enregistrer une suite de positions, de la rejouer et de la réinitialiser.</p>
+      <div class="figs">
+        <figure class="fig"><div class="fig-img"><button class="zoom" type="button" aria-label="Agrandir : Câblage : Arduino, six servomoteurs, module Bluetooth, alimentation."><img src="../assets/img/robot-cablage.webp" width="905" height="462" alt="Câblage : Arduino, six servomoteurs, module Bluetooth, alimentation." loading="lazy" decoding="async"></button></div><figcaption>Câblage : Arduino, six servomoteurs, module Bluetooth, alimentation.</figcaption></figure>
+        <figure class="fig"><div class="fig-img"><button class="zoom" type="button" aria-label="Agrandir : Programmation par blocs de l’application de commande."><img src="../assets/img/robot-app.webp" width="671" height="535" alt="Programmation par blocs de l’application de commande." loading="lazy" decoding="async"></button></div><figcaption>Programmation par blocs de l’application de commande.</figcaption></figure>
+      </div>
+      <h3>Dossier de plans</h3>
+      <ul class="drawings">
+        <li><button class="zoom" type="button" data-full="../assets/img/robot-plan-ensemble.webp" aria-label="Agrandir le plan d'ensemble du bras"><img src="../assets/img/robot-plan-ensemble-mini.webp" width="640" height="453" alt="Plan d&#x27;ensemble du bras avec nomenclature" decoding="async"></button><div><b>Plan d’ensemble</b><span>Avec nomenclature</span></div></li>
+        <li><button class="zoom" type="button" data-full="../assets/img/robot-plan-eclate.webp" aria-label="Agrandir les vues d'ensemble du bras"><img src="../assets/img/robot-plan-eclate-mini.webp" width="640" height="453" alt="Vues d&#x27;ensemble du bras" decoding="async"></button><div><b>Vues d’ensemble</b><span>Bras et pince</span></div></li>
+        <li><button class="zoom" type="button" data-full="../assets/img/robot-plan-bras.webp" aria-label="Agrandir le plan du bras vertical"><img src="../assets/img/robot-plan-bras-mini.webp" width="453" height="640" alt="Plan du bras vertical" decoding="async"></button><div><b>Bras vertical</b><span>Plan de définition</span></div></li>
+        <li><button class="zoom" type="button" data-full="../assets/img/robot-plan-support.webp" aria-label="Agrandir le plan du support articulé"><img src="../assets/img/robot-plan-support-mini.webp" width="453" height="640" alt="Plan du support articulé" decoding="async"></button><div><b>Support articulé</b><span>Plan de définition</span></div></li>
+        <li><button class="zoom" type="button" data-full="../assets/img/robot-plan-engrenage.webp" aria-label="Agrandir le plan de l'engrenage principal"><img src="../assets/img/robot-plan-engrenage-mini.webp" width="453" height="640" alt="Plan de l&#x27;engrenage principal" decoding="async"></button><div><b>Engrenage principal</b><span>Plan de définition</span></div></li>
+      </ul>
+      <h3>Compétences mobilisées</h3>
+      <ul class="chips"><li>Plans d’expériences</li><li>Essais de traction et de flexion</li><li>ANOVA, Minitab</li><li>Conception pour la fabrication additive</li><li>Modélisation cinématique</li><li>Arduino</li></ul>
+    </div>
+  </div>
+</section>
+
+<div class="wrap">
+  <nav class="pager" aria-label="Autres études de cas">
+    <a href="convoyeur-bi-etage.html"><span>Étude précédente</span><b>Convoyeur bi-étage</b></a>
+    <a href="octalysis.html"><span>Étude suivante</span><b>Outil de diagnostic Octalysis</b></a>
+  </nav>
+</div>
+
+</main>
+<footer class="footer">
+  <div class="wrap">
+    <span>© <span data-year>2026</span> HAMDI Ahmed. Images, plans et résultats de simulation issus de mes rapports de stage et de projet.</span>
+    <a href="../index.html#contact">Me contacter</a>
+  </div>
+</footer>
+<script src="../assets/js/main.js" defer></script>
+<script src="../assets/js/doe.js" defer></script><script src="../assets/js/charts.js" defer></script>
+</body>
+</html>
